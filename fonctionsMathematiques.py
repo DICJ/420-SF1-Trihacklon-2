@@ -266,7 +266,6 @@ class FonctionsMathematiques:
         """
         ★★
         Retourne le plus grand commun diviseur entre deux entiers.
-        Si b est nul, alors la fonction retourne a.
 
         Parameters:
             a(int) : Un entier

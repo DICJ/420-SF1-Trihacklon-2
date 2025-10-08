@@ -30,6 +30,7 @@ class FonctionsTemporelles:
         L'avant-midi est de 6h à 12h (exclu)
         L'après-midi est de 12h à 18h (exlu)
         Le soir est de 18h à 22h (exclu)
+        Minuit est représenté par 0
 
         Parameters:
             heure(int) : L'heure (0 à 23)
